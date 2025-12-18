@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Como Hackers Invadem Sistemas</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <span class="shield-icon">🛡️</span>
+                <h1>CyberGuard</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#methods">Métodos</a></li>
+                <li><a href="#tools">Ferramentas</a></li>
+                <li><a href="#protection">Proteção</a></li>
+                <li><a href="#cases">Casos Reais</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section hehehe -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Como Hackers Invadem Sistemas</h1>
+                <p class="hero-subtitle">Seu guia essencial para entender os métodos de ataque cibernético e aprender a se defender.</p>
+                <p class="hero-quote">"Entenda como os hackers atacam e aprenda a se defender."</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary">Explorar Conteúdo</button>
+                    <button class="btn btn-secondary">Saiba Mais</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- métodos de invasão Section -->
+    <section id="methods" class="methods">
+        <div class="container">
+            <h2>Métodos de Invasão</h2>
+            <p class="section-subtitle">Conheça os 10 principais métodos que hackers utilizam para invadir sistemas e roubar dados.</p>
+            
+            <div class="cards-grid">
+                <!-- Card 1 -->
+                <div class="card">
+                    <div class="card-icon">👁️</div>
+                    <h3>Scanning (Varredura)</h3>
+                    <p>Técnica de reconhecimento onde o atacante descobre portas abertas, serviços e sistemas.</p>
+                    <div class="card-example">
+                        <strong>Exemplo:</strong> Um atacante usa Nmap para mapear todas as portas de um servidor.
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="card">
+                    <div class="card-icon">🗄️</div>
+                    <h3>SQL Injection</h3>
+                    <p>Injeção de comandos SQL maliciosos para acessar ou modificar dados do banco de dados.</p>
+                    <div class="card-example">
+                        <strong>Exemplo:</strong> Inserir ' OR '1'='1 em um campo de login para contornar autenticação.
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="card">
+                    <div class="card-icon">💻</div>
+                    <h3>Cross-Site Scripting (XSS)</h3>
+                    <p>Injeção de scripts maliciosos em páginas web para roubar dados ou redirecionar usuários.</p>
+                    <div class="card-example">
+                        <strong>Exemplo:</strong> Um comentário com &lt;script&gt;alert('XSS')&lt;/script&gt; executado no navegador.
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="card">
+                    <div class="card-icon">⚠️</div>
+                    <h3>Engenharia Social</h3>
+                    <p>Manipulação psicológica para fazer pessoas divulgarem informações confidenciais.</p>
+                    <div class="card-example">
+                        <strong>Exemplo:</strong> Um atacante liga fingindo ser do suporte e pede a senha do funcionário.
+                    </div>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="card">
+                    <div class="card-icon">⚡</div>
+                    <h3>Força Bruta</h3>
+                    <p>Tentativas sistemáticas de todas as combinações possíveis de senhas ou chaves.</p>
+                    <div class="card-example">
+                        <strong>Exemplo:</strong> Uma ferramenta testa milhões de combinações de login por segundo.
+                    </div>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="card">
+                    <div class="card-icon">📧</div>
+                    <h3>Phishing</h3>
+                    <p>Fraude para obter informações confidenciais disfarçando-se como entidade confiável.</p>
+                    <div class="card-example">
+                        <strong>Exemplo:</strong> Um e-mail falso do banco pedindo para confirmar dados em um site falso.
+                    </div>
+                </div>
+
+                <!-- Card 7 -->
+                <div class="card">
+                    <div class="card-icon">🦠</div>
+                    <h3>Ransomware</h3>
+                    <p>Software malicioso que criptografa arquivos e exige pagamento para restaurá-los.</p>
+                    <div class="card-example">
+                        <strong>Exemplo:</strong> Um anexo infectado criptografa todos os documentos e exige resgate em Bitcoin.
+                    </div>
+                </div>
+
+                <!-- Card 8 -->
+                <div class="card">
+                    <div class="card-icon">🔌</div>
+                    <h3>Ataques a APIs</h3>
+                    <p>Exploração de falhas em autenticação, autorização ou tratamento de dados em APIs.</p>
+                    <div class="card-example">
+                        <strong>Exemplo:</strong> Mudar o ID de um produto na URL para acessar dados de outros produtos.
+                    </div>
+                </div>
+
+                <!-- Card 9 -->
+                <div class="card">
+                    <div class="card-icon">🎯</div>
+                    <h3>Vulnerabilidades CVE</h3>
+                    <p>Exploração de falhas de segurança conhecidas em softwares desatualizados.</p>
+                    <div class="card-example">
+                        <strong>Exemplo:</strong> Um exploit automatizado encontra e invade servidores com CVEs não patcheadas.
+                    </div>
+                </div>
+
+                <!-- Card 10 -->
+                <div class="card">
+                    <div class="card-icon">🤖</div>
+                    <h3>Exploits Automatizados</h3>
+                    <p>Scripts automatizados que exploram vulnerabilidades em massa.</p>
+                    <div class="card-example">
+                        <strong>Exemplo:</strong> Um scanner automatizado encontra sistemas vulneráveis e aplica exploits.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tools Section -->
+    <section id="tools" class="tools">
+        <div class="container">
+            <h2>Ferramentas Usadas por Hackers</h2>
+            <p class="section-subtitle">Conheça as principais ferramentas utilizadas em testes de penetração e como se defender.</p>
+            
+            <div class="table-wrapper">
+                <table class="tools-table">
+                    <thead>
+                        <tr>
+                            <th>Ferramenta</th>
+                            <th>Propósito (Uso Ético)</th>
+                            <th>Como Ajuda no Ataque</th>
+                            <th>Medidas de Defesa</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Nmap</strong></td>
+                            <td>Scanner de rede</td>
+                            <td>Mapeia portas abertas e serviços</td>
+                            <td>Firewalls bem configurados</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Burp Suite</strong></td>
+                            <td>Teste de segurança web</td>
+                            <td>Intercepta e modifica tráfego HTTP</td>
+                            <td>Validação robusta no back-end</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Metasploit</strong></td>
+                            <td>Framework de exploits</td>
+                            <td>Executa exploits em massa</td>
+                            <td>Manter softwares atualizados</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Kali Linux</strong></td>
+                            <td>SO para testes de penetração</td>
+                            <td>Ambiente com ferramentas de hacking</td>
+                            <td>Proteger os sistemas alvo</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Wireshark</strong></td>
+                            <td>Analisador de rede</td>
+                            <td>Captura e analisa pacotes</td>
+                            <td>Usar criptografia (HTTPS/TLS)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Hydra</strong></td>
+                            <td>Quebra de senha online</td>
+                            <td>Testa milhões de combinações</td>
+                            <td>MFA e senhas fortes</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Protection Section -->
+    <section id="protection" class="protection">
+        <div class="container">
+            <h2>Como Proteger um Sistema</h2>
+            <p class="section-subtitle">10 medidas essenciais para defender seus sistemas contra ataques cibernéticos.</p>
+            
+            <div class="protection-grid">
+                <div class="protection-item">
+                    <div class="protection-icon">✅</div>
+                    <h3>Aplicar Updates</h3>
+                    <p>Manter o SO e softwares atualizados é a defesa mais crítica contra CVEs.</p>
+                </div>
+
+                <div class="protection-item">
+                    <div class="protection-icon">✅</div>
+                    <h3>MFA (Autenticação de Dois Fatores)</h3>
+                    <p>Adicionar uma segunda camada de verificação torna o roubo de senhas inútil.</p>
+                </div>
+
+                <div class="protection-item">
+                    <div class="protection-icon">✅</div>
+                    <h3>Firewalls</h3>
+                    <p>Atuam como barreira filtrando tráfego e bloqueando portas desnecessárias.</p>
+                </div>
+
+                <div class="protection-item">
+                    <div class="protection-icon">✅</div>
+                    <h3>Senhas Fortes</h3>
+                    <p>Usar senhas longas, complexas e únicas para cada serviço.</p>
+                </div>
+
+                <div class="protection-item">
+                    <div class="protection-icon">✅</div>
+                    <h3>Criptografia</h3>
+                    <p>Criptografar dados em repouso e em trânsito (HTTPS/TLS).</p>
+                </div>
+
+                <div class="protection-item">
+                    <div class="protection-icon">✅</div>
+                    <h3>Limitar Portas Abertas</h3>
+                    <p>Desativar portas que não são estritamente necessárias.</p>
+                </div>
+
+                <div class="protection-item">
+                    <div class="protection-icon">✅</div>
+                    <h3>Validações no Back-end</h3>
+                    <p>Nunca confiar em dados do cliente; validar tudo no servidor.</p>
+                </div>
+
+                <div class="protection-item">
+                    <div class="protection-icon">✅</div>
+                    <h3>Prepared Statements</h3>
+                    <p>Técnica que separa código SQL dos dados para prevenir SQL Injection.</p>
+                </div>
+
+                <div class="protection-item">
+                    <div class="protection-icon">✅</div>
+                    <h3>Backup Frequente</h3>
+                    <p>Backups regulares permitem recuperação após ataques de ransomware.</p>
+                </div>
+
+                <div class="protection-item">
+                    <div class="protection-icon">✅</div>
+                    <h3>Políticas de Acesso</h3>
+                    <p>Princípio do menor privilégio: usuários com apenas permissões necessárias.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Real Cases Section -->
+    <section id="cases" class="cases">
+        <div class="container">
+            <h2>Casos Reais de Ataques Famosos</h2>
+            <p class="section-subtitle">Conheça um dos maiores ataques cibernéticos da história e suas lições.</p>
+            
+            <div class="case-card">
+                <h3>🔴 WannaCry Ransomware (2017)</h3>
+                <p class="case-subtitle">Um dos maiores ataques cibernéticos da história</p>
+                
+                <div class="case-content">
+                    <div class="case-item">
+                        <h4>⚠️ O que aconteceu</h4>
+                        <p>Em maio de 2017, o ransomware WannaCry se espalhou rapidamente por mais de 150 países, infectando centenas de milhares de computadores, incluindo sistemas críticos de hospitais (NHS no Reino Unido), empresas e agências governamentais. O malware criptografava os arquivos e exigia um resgate em Bitcoin.</p>
+                    </div>
+
+                    <div class="case-item">
+                        <h4>🔒 Qual vulnerabilidade foi explorada</h4>
+                        <p>O WannaCry explorou uma vulnerabilidade conhecida como <strong>EternalBlue</strong>, um exploit desenvolvido pela NSA e vazado publicamente. Essa falha estava presente no protocolo SMB (Server Message Block) do Windows, permitindo que o malware se propagasse automaticamente entre computadores na mesma rede.</p>
+                    </div>
+
+                    <div class="case-item">
+                        <h4>💥 Impacto</h4>
+                        <p>O ataque causou um prejuízo estimado em bilhões de dólares globalmente. No Reino Unido, forçou o cancelamento de milhares de consultas médicas e cirurgias. O ataque demonstrou a fragilidade de infraestruturas críticas que não mantinham seus sistemas atualizados.</p>
+                    </div>
+
+                    <div class="case-item">
+                        <h4>✅ Como poderia ter sido evitado</h4>
+                        <p>A Microsoft havia lançado um patch de segurança para a vulnerabilidade EternalBlue meses antes do ataque. A principal forma de prevenção teria sido a <strong>aplicação imediata desse patch</strong> (atualização) nos sistemas vulneráveis. Além disso, ter um <strong>backup de dados</strong> isolado teria permitido a recuperação sem a necessidade de pagar o resgate.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>🛡️ CyberGuard</h3>
+                    <p>Educação em cibersegurança para entender e combater ameaças digitais.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Seções</h4>
+                    <ul>
+                        <li><a href="#methods">Métodos de Invasão</a></li>
+                        <li><a href="#tools">Ferramentas</a></li>
+                        <li><a href="#protection">Proteção</a></li>
+                        <li><a href="#cases">Casos Reais</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Recursos</h4>
+                    <ul>
+                        <li><a href="#">Documentação</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Contato</a></li>
+                        <li><a href="#">Privacidade</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 CyberGuard. Educação em Cibersegurança. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
